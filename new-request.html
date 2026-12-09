@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>New request · E-Approval</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">✓</span> E-Approval <small>DEMONSTRATOR</small></a><nav><a href="index.html">Dashboard</a><a class="active" href="new-request.html">New request</a><a href="outbox.html">Email outbox</a></nav></header>
+<main class="container narrow"><a class="back" href="index.html">← Back to dashboard</a><p class="eyebrow">REQUEST SETUP</p><h1>Create approval request</h1><p class="muted">Add a document and arrange reviewers in the order they should be asked to respond.</p>
+<form id="requestForm" class="panel">
+  <label>Request title<input id="title" required maxlength="120" placeholder="e.g. HDR Approval Demonstration"></label>
+  <label>Document <span class="optional">PDF recommended</span><input id="document" type="file" accept=".pdf,application/pdf"><small class="field-help">This demo records the selected filename only. It does not upload the file to a server.</small></label>
+  <div class="label-row"><label for="approvers">Approvers</label><span class="optional">One reviewer per line</span></div>
+  <textarea id="approvers" rows="6" required placeholder="1, Alice Supervisor, alice@example.com&#10;2, Bob Dean, bob@example.com&#10;3, Carol Registrar, carol@example.com"></textarea>
+  <div class="helper"><strong>How to set stages</strong><p>Use: <code>stage number, full name, email</code>. Reviewers with the same stage number are in a shared stage. The next stage opens after every reviewer in the current stage has responded.</p></div>
+  <div class="form-actions"><a class="btn btn-light" href="index.html">Cancel</a><button class="btn btn-primary" type="submit">Start approval workflow →</button></div>
+  <p id="formError" class="error" role="alert"></p>
+</form>
+<div class="notice"><span>ⓘ</span><div><strong>Demo email behaviour</strong><p>One-time link and access code messages are simulated in the Email Outbox page. No actual email is sent.</p></div></div>
+</main><footer>Team 3 · CIS6501 Advanced Information Systems Project <span>Demonstrator only</span></footer><script src="app.js"></script></body></html>

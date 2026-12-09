@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Approval Demonstrator</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">✓</span> E-Approval <small>DEMONSTRATOR</small></a><nav><a class="active" href="index.html">Dashboard</a><a href="new-request.html">New request</a><a href="outbox.html">Email outbox</a></nav></header>
+<main class="container">
+  <section class="hero"><div><p class="eyebrow">CIS6501 · FEASIBILITY PROTOTYPE</p><h1>Approval workflows,<br><em>made clearer.</em></h1><p class="hero-copy">A simple demonstrator for sequential HDR approval requests, shared-stage reviewers and an auditable decision history.</p><a class="btn btn-primary" href="new-request.html">＋ Create a request</a></div><div class="hero-art"><div class="art-card"><span class="art-icon">✓</span><strong>Approval in progress</strong><div class="progress"><i></i></div><div class="art-meta"><span>Stage 1 of 3</span><b>Active</b></div><div class="mini-people"><span>AS</span><span>BD</span><span>CR</span></div></div></div></section>
+  <section class="stats"><article class="stat"><span>Total requests</span><strong id="totalCount">0</strong><small>Created in this browser</small></article><article class="stat"><span>In progress</span><strong id="progressCount">0</strong><small>Awaiting a decision</small></article><article class="stat"><span>Completed</span><strong id="completedCount">0</strong><small>All stages decided</small></article></section>
+  <section class="section-head"><div><p class="eyebrow">WORKSPACE</p><h2>Recent requests</h2></div><a class="text-link" href="new-request.html">＋ New request</a></section>
+  <div id="requestList" class="request-list"></div>
+  <div class="notice"><span>ⓘ</span><div><strong>Prototype limitation</strong><p>This is a browser-based feasibility demonstrator. It does not send real emails, verify legal identity or provide legally certified electronic signatures. Data is stored in this browser only.</p></div></div>
+</main><footer>Team 3 · CIS6501 Advanced Information Systems Project <span>Demonstrator only</span></footer>
+<script src="app.js"></script><script>renderDashboard();</script>
+</body></html>
